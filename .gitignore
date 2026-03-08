@@ -1,0 +1,11 @@
+# CIFAR-10 dataset (too large for GitHub)
+data/cifar-10-python.tar.gz
+data/cifar-10-batches-py/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+venv/
+.venv/
